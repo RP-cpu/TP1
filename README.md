@@ -11,7 +11,7 @@ Grupo 7
 
 int main()
 {
-    
+    printf"(Hello World)";
 }
 
 
